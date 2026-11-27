@@ -5,7 +5,7 @@
   "primary_seal_standard": "AGLS-432-Phi",
   "external_bridge_mode": "PURE_AGLS_432_PHI_ONLY",
   "source_code_disclosed": false,
-  "recorded_utc": "2026-11-27T21:41:07.258637+00:00",
+  "recorded_utc": "2026-11-27T21:43:17.286894+00:00",
   "resonance_hz": 432.0,
   "artifacts_count": 36,
   "artifacts": [
@@ -171,8 +171,8 @@
     },
     {
       "artifact_path": "avalon.os/core/avalon_qholo_constellation.py",
-      "size_bytes": 139745,
-      "agls_432_phi_hex": "7b11f10c94199e3f904a1fb0bc74b953207a1016b21d395eaa86c8cb4c2de3e4"
+      "size_bytes": 140110,
+      "agls_432_phi_hex": "588d9dd144a026b07954b925a4a501cfce76fa912f2fc9b712fefc3a9e6c5465"
     },
     {
       "artifact_path": "avalon.os/core/qholo_constellation.avl",
@@ -190,5 +190,5 @@
       "agls_432_phi_hex": "9fd5e3d72c06e11c0ef7c4efbca7bdd85aed84ea20b9d74f084890bb5e5e0940"
     }
   ],
-  "manifest_root_agls_hex": "cac9a29af3a39ba3616229f863cc82cd207778dd483acce7fb09c409a823ed32"
+  "manifest_root_agls_hex": "58e2f7449ff160f9876fd2c24db7f25d4ef37f8d87c9a8bfede276383670dcf1"
 }
