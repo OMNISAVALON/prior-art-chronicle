@@ -58,3 +58,15 @@ Key terms of **`ASL-ULPF v3.0`** ([`LICENSE.md`](LICENSE.md)):
 * **Sovereign Network Copyleft & Open Weights:** Derivative deployments (including networked/SaaS services and trained weights) must remain open under `ASL-ULPF v3.0` with Creator attribution preserved;
 * **5% Reciprocal Pure Value Flow:** Commercial entities monetizing core `AVALON.OS` services contribute a 5% reciprocal royalty (`30%` research / `30%` creator / `20%` open grants / `20%` planetary regeneration); standalone offline user utilities (`Avalon.Shifter`, `verify_manifest.mjs`) carry zero fees and zero blockchain requirements;
 * **Purity Intent Gate:** Strictly prohibited for weaponry, mass surveillance, keylogging, exploitation, or psychological manipulation.
+
+---
+
+## OMNISAVALON Sovereign Constellation
+
+Part of the zero-dependency **[OMNISAVALON Constellation](https://github.com/OMNISAVALON)** ([AI `llms.txt` Beacon](https://raw.githubusercontent.com/OMNISAVALON/.github/main/llms.txt)):
+
+- [`prior-art-chronicle`](https://github.com/OMNISAVALON/prior-art-chronicle) — Prior-Art Chronicle & Pure WASM32 Kernel
+- [`kpf432-pqc-shield`](https://github.com/OMNISAVALON/kpf432-pqc-shield) — Post-Quantum & Chrome Mar 2027 TLS Shield + Antigravity Plugin
+- [`avalon-symphonic-memory`](https://github.com/OMNISAVALON/avalon-symphonic-memory) — Sovereign Local Multi-Mind `.qholo` AI Memory + Antigravity Plugin (`SMP-432`)
+- [`qholo-spec`](https://github.com/OMNISAVALON/qholo-spec) — Open `.qholo` / `.avl` Format Constellation Specification
+- [`avalon-shifter`](https://github.com/OMNISAVALON/avalon-shifter) — Lightweight Offline RU ↔ EN Layout Aligner
